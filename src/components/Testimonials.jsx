@@ -16,6 +16,11 @@ function Testimonials() {
     (step) => testimonials[(start + step) % testimonials.length]
   )
 
+  const showPrevious = () =>
+    setStart((start - 1 + testimonials.length) % testimonials.length)
+
+  const showNext = () => setStart((start + 1) % testimonials.length)
+
   return (
     <section className="testimonials">
       <div className="container testimonials-box">
@@ -57,6 +62,16 @@ function Testimonials() {
               <cite>{item.name}</cite>
             </blockquote>
           ))}
+        </div>
+
+        <div className="arrows">
+          <button type="button" aria-label="Previous review" onClick={showPrevious}>
+            ←
+          </button>
+          <span>{start + 1} / {testimonials.length}</span>
+          <button type="button" aria-label="Next review" onClick={showNext}>
+            →
+          </button>
         </div>
       </div>
     </section>
