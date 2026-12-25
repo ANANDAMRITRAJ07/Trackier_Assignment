@@ -1,0 +1,21 @@
+@media (max-width: 900px) {
+  .hero-inner,
+  .tab-content,
+  .demo-box { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 36px; }
+  .solutions-grid { grid-template-columns: repeat(2, 1fr); }
+  .tabs { grid-template-columns: repeat(2, 1fr); }
+  .testimonials-box { grid-template-columns: 1fr; padding: 30px 20px; }
+  .dots { flex-direction: row; justify-content: center; }
+  .footer-columns { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .solutions-grid,
+  .tabs { grid-template-columns: 1fr; }
+  .footer-columns { grid-template-columns: repeat(2, 1fr); }
+  .footer-top { flex-direction: column; gap: 16px; }
+  .hero-buttons { flex-wrap: wrap; }
+  .solutions h2 br { display: none; }
+  .tab-art { font-size: 90px; }
+}

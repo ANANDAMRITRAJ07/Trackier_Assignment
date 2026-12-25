@@ -1,0 +1,28 @@
+.features { padding: 40px 0; }
+.features h2 { text-align: center; font-size: 30px; margin-bottom: 30px; }
+
+.tabs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-bottom: 10px; }
+.tab { display: flex; align-items: center; gap: 20px; padding: 28px 24px; background: #fff; border: 1px solid #dcdee8; border-radius: 10px; font: inherit; font-size: 18px; line-height: 1.2; color: #111; text-align: left; cursor: pointer; }
+.tab.active { background: #e6f3ff; border-color: #e6f3ff; }
+.tab-icon { flex-shrink: 0; width: 50px; height: 50px; display: grid; place-items: center; background: #e6f3ff; border-radius: 6px; }
+.tab-icon img { width: 30px; height: 30px; }
+
+.tab-content { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; background: #e6f3ff; border-radius: 8px; padding: 28px; min-height: 380px; }
+.tab-content p { line-height: 1.7; margin-bottom: 24px; text-align: justify; color: #111; }
+.tab-content li { display: flex; align-items: center; gap: 18px; margin-bottom: 24px; }
+.tab-content li strong { display: block; color: #060a2b; }
+.tab-content li div span { line-height: 1.6; color: #111; }
+.point-icon { flex-shrink: 0; width: 60px; height: 60px; display: grid; place-items: center; background: #ff4d7e; border-radius: 12px; }
+.point-icon img { display: block; width: 62px; height: 62px; }
+
+.tab-art { display: grid; place-items: center; }
+.tab-art img { display: block; width: 100%; max-width: 500px; height: 400px; object-fit: contain; margin: 0 auto; }
+
+@media (max-width: 1100px) {
+  .tab { flex-direction: column; gap: 10px; padding: 16px 10px; text-align: center; font-size: 16px; }
+}
+
+@media (max-width: 768px) {
+  .tab-content p { text-align: left; }
+  .tab-art img { height: 260px; }
+}

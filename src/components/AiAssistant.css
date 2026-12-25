@@ -1,0 +1,42 @@
+.ai {
+  text-align: center;
+  padding: 60px 0;
+  background:
+    radial-gradient(circle at 35% 50%, #ffeaf4, transparent 40%),
+    radial-gradient(circle at 65% 50%, #e8edff, transparent 40%);
+}
+
+.ai-icon { font-size: 40px; }
+.ai h2 { font-size: 34px; font-weight: 300; margin: 12px 0; }
+.ai h2 strong { font-weight: 600; }
+.ai p { max-width: 560px; margin: 0 auto 28px; line-height: 1.5; }
+
+.ai-button { display: inline-block; background: #fff; border-radius: 8px; padding: 12px 24px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08); }
+.ai-button:hover { background: var(--navy); color: #fff; }
+img.ai-icon {
+  display: block;
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  margin: 0 auto 16px;
+  animation: star-bounce 1.6s ease-in-out infinite;
+}
+
+@keyframes star-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  img.ai-icon { animation: none; }
+}
+.ai-fade {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.ai-fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}

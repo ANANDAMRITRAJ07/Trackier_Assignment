@@ -1,0 +1,15 @@
+export const brands = [
+  { name: 'Brand 1', logo: '/images/Brand 1.jpg' },
+  { name: 'Brand 2', logo: '/images/Brand 2.jpg' },
+  { name: 'Brand 3', logo: '/images/Brand 3.jpg' },
+  { name: 'Brand 4', logo: '/images/Brand 4.jpg' },
+  { name: 'Brand 5', logo: '/images/Brand 5.jpg' },
+  { name: 'Brand 6', logo: '/images/Brand 6.png' },
+  { name: 'Brand 7', logo: '/images/Brand 7.png' },
+  { name: 'Brand 8', logo: '/images/Brand 8.png' },
+  { name: 'Brand 9', logo: '/images/Brand 9.png' },
+  { name: 'Brand 10', logo: '/images/Brand 10.png' },
+  { name: 'Brand 11', logo: '/images/Brand 11.png' },
+  { name: 'Brand 12', logo: '/images/Brand 12.png' },
+  { name: 'Brand 13', logo: '/images/Brand 13.png' },
+]

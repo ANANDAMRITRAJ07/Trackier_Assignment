@@ -1,0 +1,29 @@
+.testimonials { padding: 20px 0; }
+.testimonials-box { position: relative; overflow: hidden; display: grid; grid-template-columns: 1fr 20px 1fr; gap: 24px; align-items: center; background: var(--navy); color: #fff; border-radius: 8px; padding: 50px 40px 110px; }
+.testimonials h2 { font-size: 40px; line-height: 1.1; margin-bottom: 24px; }
+
+.ratings { display: inline-flex; border: 1px solid #2f6bd8; border-radius: 6px; }
+.ratings div { display: flex; flex-direction: column; align-items: center; padding: 10px 18px; }
+.ratings span { color: #ffd84d; font-size: 13px; }
+
+.certificates { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 28px; }
+.certificates img { width: 90px; height: 80px; object-fit: contain; }
+
+.dots { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.testimonials .dot { width: 10px; height: 10px; padding: 0; border: none; border-radius: 50%; background: #1c2140; cursor: pointer; transition: background-color 0.3s; }
+.testimonials .dot.active { background: #ffd23f; }
+
+.quotes-window { --step: 154px; height: calc(var(--step) * 3 - 14px); overflow: hidden; }
+.quotes { display: flex; flex-direction: column; gap: 14px; }
+.quotes blockquote { height: 140px; flex-shrink: 0; overflow: hidden; margin: 0; background: #1c2140; border-radius: 4px; padding: 14px 18px; line-height: 1.5; }
+.quotes cite { display: block; margin-top: 6px; color: #ffd23f; font-style: normal; font-weight: 600; }
+
+.reviews-decor { position: absolute; left: 5%; bottom: 0; width: 90%; height: auto; pointer-events: none; }
+
+@media (max-width: 768px) {
+  .testimonials-box { grid-template-columns: 16px 1fr; padding: 30px 16px 90px; }
+  .testimonials-box > div:first-child { grid-column: 1 / -1; }
+  .quotes-window { --step: 204px; }
+  .quotes blockquote { height: 190px; }
+  .certificates img { width: 70px; height: 62px; }
+}

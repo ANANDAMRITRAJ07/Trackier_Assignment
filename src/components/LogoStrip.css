@@ -1,0 +1,40 @@
+.logo-strip {
+  background: #fff;
+  padding: 60px 0;
+}
+
+.logo-window {
+  max-width: 1600px;
+  margin: 0 auto;
+  overflow: hidden;
+  container-type: inline-size;
+}
+
+.logo-track {
+  display: flex;
+  width: max-content;
+  animation: logo-slide linear infinite;
+}
+
+.logo-slot {
+  width: 20cqw;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-slot img {
+  max-width: 85%;
+  height: 90px;
+  object-fit: contain;
+}
+
+@keyframes logo-slide {
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 768px) {
+  .logo-slot { width: 33.333cqw; }
+  .logo-slot img { height: 56px; }
+}
