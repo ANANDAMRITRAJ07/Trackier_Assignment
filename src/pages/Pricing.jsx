@@ -101,7 +101,7 @@ function Pricing() {
           <p>Book a demo and get guidance for your campaigns.</p>
           <a href="#">Book a Demo</a>
         </div>
-        <img src="/images/pricing-help.png" alt="" />
+        <img src="/images/pricing-help.avif" alt="" />
       </div>
     </main>
   )

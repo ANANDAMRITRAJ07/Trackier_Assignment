@@ -29,3 +29,14 @@
   .help { flex-direction: column; }
   .help img { max-width: 80%; }
 }
+.pricing .help { display: flex; justify-content: space-between; align-items: center; gap: 20px; background: #fff8e1; border-radius: 8px; padding: 0 30px; margin-block: 30px; min-height: 190px; }
+.pricing .help > div { max-width: 480px; padding: 30px 0; }
+.pricing .help p { margin-top: 10px; }
+.pricing .help a { display: inline-block; margin-top: 14px; background: #050a2c; color: #fff; padding: 9px 16px; border-radius: 4px; font-weight: 600; }
+.pricing .help img { align-self: flex-end; display: block; width: 40%; max-height: 230px; object-fit: contain; object-position: bottom right; }
+
+@media (max-width: 768px) {
+  .pricing .help { flex-direction: column; text-align: center; padding: 0 16px; }
+  .pricing .help > div { padding: 24px 0 0; }
+  .pricing .help img { align-self: center; width: 90%; object-position: bottom; }
+}
