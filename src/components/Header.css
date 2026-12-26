@@ -122,13 +122,3 @@
   .header .nav-item:hover > button.nav-link { color: #ff4d7d; }
   .header .nav-item:not(.mega):hover > .nav-link::before { content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 30px; }
 }
-
-/* Cream header on the Request Demo page */
-.light-header .header { background: #fff8e1; color: #050a2c; }
-.light-header .header .menu-toggle { color: #050a2c; }
-.light-header .header .btn-filled { color: #fff; }
-.light-header .header .btn-outline { border-color: #050a2c; }
-
-@media (max-width: 1024px) {
-  .light-header .header .menu { background: #fff8e1; }
-}

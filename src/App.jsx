@@ -15,7 +15,6 @@ import './responsive.css'
 
 function App() {
   const path = window.location.pathname.replace(/\/$/, '')
-  const light = path === '/demo' || path === '/trial'
 
   let page = (
     <main>
@@ -34,11 +33,11 @@ function App() {
   if (path === '/trial') page = <FreeTrial />
 
   return (
-    <div className={light ? 'light-header' : ''}>
-      <Header light={light} />
+    <>
+      <Header />
       {page}
       <Footer />
-    </div>
+    </>
   )
 }
 
