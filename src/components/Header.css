@@ -31,6 +31,11 @@
 .btn-filled { background: #2e3452; }
 .btn-outline { border-color: #fff; }
 
+/* Header button hover */
+.header .header-buttons .btn { transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease; }
+.header .header-buttons .btn-filled:hover { background: #27db94; color: #000; }
+.header .header-buttons .btn-outline:hover { border-color: #27db94; }
+
 @media (max-width: 1024px) {
   .menu-toggle { display: block; }
   .menu { display: none; position: absolute; top: 76px; left: 0; right: 0; background: var(--navy); padding: 20px 4%; max-height: calc(100vh - 76px); overflow-y: auto; }
@@ -43,6 +48,8 @@
   .nav-item.open .dropdown { display: flex; }
   .header-buttons { margin-top: 16px; }
 }
+
+/* Platform mega menu */
 .header .mega .mega-menu a { display: flex; align-items: center; gap: 10px; padding: 8px 0; color: #111; }
 .header .mega .mega-menu ul { list-style: none; margin: 0; padding: 30px; }
 .header .mega .dropdown-heading { font-weight: 700; color: #1b2f55; margin-bottom: 10px; }
@@ -55,7 +62,7 @@
 .mega-arrow { margin-left: auto; flex-shrink: 0; }
 .mega-bear { display: none; }
 
-@media (min-width: 901px) {
+@media (min-width: 1025px) {
   .header .header-inner { position: relative; }
   .header .nav-item.mega { position: static; }
 
@@ -85,11 +92,13 @@
   .mega-menu ul:nth-of-type(3) { border-radius: 0 20px 20px 0; padding-bottom: 210px; }
   .mega-bear { display: block; position: absolute; right: 0; bottom: 0; width: 38%; pointer-events: none; }
 }
+
+/* Resources and Why menus */
 .header .icon-menu ul { list-style: none; margin: 0; padding: 0; }
 .header .icon-menu a { display: flex; align-items: center; gap: 10px; padding: 8px 0; color: #1b2f55; white-space: nowrap; }
 .header .icon-menu a:hover { color: #3366f5; }
 
-@media (min-width: 901px) {
+@media (min-width: 1025px) {
   .header .nav-item:not(.mega) { position: relative; }
 
   .header .dropdown.icon-menu {
@@ -112,4 +121,14 @@
 
   .header .nav-item:hover > button.nav-link { color: #ff4d7d; }
   .header .nav-item:not(.mega):hover > .nav-link::before { content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 30px; }
+}
+
+/* Cream header on the Request Demo page */
+.light-header .header { background: #fff8e1; color: #050a2c; }
+.light-header .header .menu-toggle { color: #050a2c; }
+.light-header .header .btn-filled { color: #fff; }
+.light-header .header .btn-outline { border-color: #050a2c; }
+
+@media (max-width: 1024px) {
+  .light-header .header .menu { background: #fff8e1; }
 }

@@ -9,30 +9,34 @@ import DemoBanner from './components/DemoBanner'
 import Faq from './components/Faq'
 import Footer from './components/Footer'
 import Pricing from './pages/Pricing'
+import RequestDemo from './pages/RequestDemo'
 import './responsive.css'
 
 function App() {
-  const isPricing = window.location.pathname.startsWith('/pricing')
+  const path = window.location.pathname.replace(/\/$/, '')
+  const isDemo = path === '/demo'
+
+  let page = (
+    <main>
+      <Hero />
+      <LogoStrip />
+      <Solutions />
+      <Features />
+      <AiAssistant />
+      <Testimonials />
+      <DemoBanner />
+      <Faq />
+    </main>
+  )
+  if (path === '/pricing') page = <Pricing />
+  if (isDemo) page = <RequestDemo />
 
   return (
-    <>
-      <Header />
-      {isPricing ? (
-        <Pricing />
-      ) : (
-        <main>
-          <Hero />
-          <LogoStrip />
-          <Solutions />
-          <Features />
-          <AiAssistant />
-          <Testimonials />
-          <DemoBanner />
-          <Faq />
-        </main>
-      )}
+    <div className={isDemo ? 'light-header' : ''}>
+      <Header light={isDemo} />
+      {page}
       <Footer />
-    </>
+    </div>
   )
 }
 

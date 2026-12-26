@@ -8,7 +8,7 @@ import {
   FaArrowRightArrowLeft, FaUserLock, FaHandHoldingHeart,
 } from 'react-icons/fa6'
 import { headerMenu } from '../data/menu'
-import { brandName, headerLogo } from '../data/site'
+import { brandName, headerLogo, footerLogo } from '../data/site'
 import './Header.css'
 
 const icons = {
@@ -44,7 +44,7 @@ const icons = {
   'Social Impact': FaHandHoldingHeart,
 }
 
-function Header() {
+function Header({ light }) {
   const [menuOpen, setMenuOpen] = useState(false)
   const [openItem, setOpenItem] = useState(null)
 
@@ -52,7 +52,11 @@ function Header() {
     <header className="header">
       <div className="container header-inner">
         <a href="/" className="logo">
-          <img src={headerLogo} alt={`${brandName} practice project`} style={{ height: '36px' }} />
+          <img
+            src={light ? footerLogo : headerLogo}
+            alt={`${brandName} practice project`}
+            style={{ height: '36px' }}
+          />
         </a>
 
         <button
@@ -119,7 +123,7 @@ function Header() {
           </nav>
 
           <div className="header-buttons">
-            <a href="#" className="btn btn-filled">Request Demo</a>
+            <a href="/demo" className="btn btn-filled">Request Demo</a>
             <a href="#" className="btn btn-outline">Free Trial</a>
           </div>
         </div>
