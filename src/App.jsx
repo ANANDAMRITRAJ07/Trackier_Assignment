@@ -8,22 +8,29 @@ import Testimonials from './components/Testimonials'
 import DemoBanner from './components/DemoBanner'
 import Faq from './components/Faq'
 import Footer from './components/Footer'
+import Pricing from './pages/Pricing'
 import './responsive.css'
 
 function App() {
+  const isPricing = window.location.pathname.startsWith('/pricing')
+
   return (
     <>
       <Header />
-      <main>
-        <Hero />
-        <LogoStrip />
-        <Solutions />
-        <Features />
-        <AiAssistant />
-        <Testimonials />
-        <DemoBanner />
-        <Faq />
-      </main>
+      {isPricing ? (
+        <Pricing />
+      ) : (
+        <main>
+          <Hero />
+          <LogoStrip />
+          <Solutions />
+          <Features />
+          <AiAssistant />
+          <Testimonials />
+          <DemoBanner />
+          <Faq />
+        </main>
+      )}
       <Footer />
     </>
   )

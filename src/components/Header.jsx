@@ -51,7 +51,7 @@ function Header() {
   return (
     <header className="header">
       <div className="container header-inner">
-        <a href="#" className="logo">
+        <a href="/" className="logo">
           <img src={headerLogo} alt={`${brandName} practice project`} style={{ height: '36px' }} />
         </a>
 
@@ -85,7 +85,9 @@ function Header() {
                         {item.title} ▾
                       </button>
                     ) : (
-                      <a href="#" className="nav-link">{item.title}</a>
+                      <a href={item.title === 'Pricing' ? '/pricing' : '#'} className="nav-link">
+                        {item.title}
+                      </a>
                     )}
 
                     {item.groups && (
