@@ -124,7 +124,7 @@ function Header({ light }) {
 
           <div className="header-buttons">
             <a href="/demo" className="btn btn-filled">Request Demo</a>
-            <a href="#" className="btn btn-outline">Free Trial</a>
+            <a href="/trial" className="btn btn-outline">Free Trial</a>
           </div>
         </div>
       </div>

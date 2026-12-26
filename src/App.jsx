@@ -10,11 +10,12 @@ import Faq from './components/Faq'
 import Footer from './components/Footer'
 import Pricing from './pages/Pricing'
 import RequestDemo from './pages/RequestDemo'
+import FreeTrial from './pages/FreeTrial'
 import './responsive.css'
 
 function App() {
   const path = window.location.pathname.replace(/\/$/, '')
-  const isDemo = path === '/demo'
+  const light = path === '/demo' || path === '/trial'
 
   let page = (
     <main>
@@ -29,11 +30,12 @@ function App() {
     </main>
   )
   if (path === '/pricing') page = <Pricing />
-  if (isDemo) page = <RequestDemo />
+  if (path === '/demo') page = <RequestDemo />
+  if (path === '/trial') page = <FreeTrial />
 
   return (
-    <div className={isDemo ? 'light-header' : ''}>
-      <Header light={isDemo} />
+    <div className={light ? 'light-header' : ''}>
+      <Header light={light} />
       {page}
       <Footer />
     </div>

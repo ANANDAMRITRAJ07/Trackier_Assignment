@@ -1,0 +1,9 @@
+.trial-faq { max-width: 840px; margin: 0 auto; padding: 30px 16px 50px; }
+.trial-faq h2 { text-align: center; color: #33365c; margin-bottom: 30px; }
+.trial-faq details { background: #eef4ff; border-radius: 6px; padding: 16px 30px; margin-bottom: 12px; }
+.trial-faq summary { display: flex; justify-content: space-between; gap: 16px; list-style: none; font-weight: 600; cursor: pointer; }
+.trial-faq summary::-webkit-details-marker { display: none; }
+.trial-faq summary::after { content: '+'; color: #007bff; }
+.trial-faq details[open] summary { color: #3366f5; }
+.trial-faq details[open] summary::after { content: '−'; }
+.trial-faq p { margin-top: 10px; }
